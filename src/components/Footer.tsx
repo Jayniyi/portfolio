@@ -16,7 +16,7 @@ const Footer = () => {
           
           <div className="mb-6">
             <h3 className="text-xl font-bold bg-gradient-cyber bg-clip-text text-transparent mb-2">
-              Fullstack Developer
+              Frontend Developer | cybersecurity analyst
             </h3>
             <p className="text-muted-foreground">
               Transforming ideas into digital reality

@@ -19,20 +19,22 @@ const Hero = () => {
       
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto animate-slide-in">
-        <div className="mb-6">
-          <h1 className="text-5xl md:text-7xl font-bold mb-4 bg-gradient-cyber bg-clip-text text-transparent">
-            Frontend Developer
-          </h1>
-          <h2 className="text-2xl md:text-3xl text-foreground/90 mb-6">
-            Aspiring Cybersecurity Professional
-          </h2>
-        </div>
+  <div className="mb-6">
+    <h1 className="text-5xl md:text-7xl font-bold mb-4 bg-gradient-cyber bg-clip-text text-transparent">
+      Cybersecurity Analyst & Frontend Developer
+    </h1>
+    <h2 className="text-2xl md:text-3xl text-foreground/90 mb-6">
+      I secure systems, build resilient web applications, and create digital experiences that are both safe and seamless.
+    </h2>
+  </div>
+
         
-        <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-          I'm a passionate developer from Nigeria, transforming complex problems into simple, 
-          beautiful, and intuitive designs. Building websites that are functional, user-friendly, 
-          and visually appealing with a personal touch.
-        </p>
+<p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
+  I'm a cybersecurity analyst and frontend developer from Nigeria, dedicated to creating secure, 
+  efficient, and user-centered digital solutions. I combine creative design with technical depth 
+  to build web experiences that are not only beautiful—but resilient against modern threats.
+</p>
+
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-10">
             <a href="mailto:obasanjoseph9@gmail.com" style={{ textDecoration: 'none' }}>

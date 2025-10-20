@@ -1,56 +1,86 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { 
-  Code, 
-  Palette, 
-  Database, 
-  GitBranch, 
-  Layers,
-  Shield,
-  Smartphone,
+  ShieldCheck,
+  Network,
+  Lock,
+  Bug,
+  Code,
+  Database,
+  GitBranch,
+  Brain,
   Globe
 } from "lucide-react";
 
 const skillCategories = [
   {
-    category: "Frontend Development",
-    icon: Code,
-    skills: ["React", "Vue.js", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
-    color: "bg-gradient-cyber"
-  },
-  {
-    category: "Styling & Design",
-    icon: Palette,
-    skills: ["Tailwind CSS", "Bulma CSS", "CSS3", "Responsive Design"],
-    color: "bg-gradient-to-r from-cyber-secondary to-accent"
-  },
-  {
-    category: "Backend & Database",
-    icon: Database,
-    skills: ["Firebase", "NoSQL", "API Integration"],
-    color: "bg-gradient-to-r from-accent to-cyber-primary"
-  },
-  {
-    category: "Development Tools",
-    icon: GitBranch,
-    skills: ["Git", "Version Control", "Collaboration"],
+    category: "Cybersecurity Core",
+    icon: ShieldCheck,
+    skills: [
+      "Threat Detection & Response",
+      "Incident Handling",
+      "Network Security",
+      "SOC Monitoring",
+      "Cyber Defense Techniques"
+    ],
     color: "bg-gradient-to-r from-cyber-primary to-cyber-glow"
   },
   {
-    category: "Specializations",
-    icon: Shield,
-    skills: ["Cybersecurity", "Full-Stack Development", "Problem Solving"],
+    category: "Offensive Security",
+    icon: Bug,
+    skills: [
+      "Penetration Testing",
+      "Vulnerability Assessment",
+      "Phishing Simulation",
+      "Social Engineering Awareness"
+    ],
+    color: "bg-gradient-to-r from-accent to-cyber-secondary"
+  },
+  {
+    category: "Defensive & Analytical Tools",
+    icon: Lock,
+    skills: [
+      "SIEM Tools (e.g., Splunk, Azure Sentinel)",
+      "Firewall Management",
+      "Endpoint Security",
+      "Log Analysis",
+      "IDS/IPS Systems"
+    ],
+    color: "bg-gradient-to-r from-cyber-secondary to-accent"
+  },
+  {
+    category: "Networking & Systems",
+    icon: Network,
+    skills: [
+      "TCP/IP & OSI Model",
+      "Linux & Windows Security",
+      "Cloud Security (AWS, Azure)",
+      "Network Scanning & Mapping"
+    ],
+    color: "bg-gradient-to-r from-secondary to-cyber-primary"
+  },
+  {
+    category: "Frontend Development",
+    icon: Code,
+    skills: [
+      "React",
+      "Vue.js",
+      "JavaScript (ES6+)",
+      "Tailwind CSS",
+      "Responsive Design",
+      "API Integration"
+    ],
     color: "bg-gradient-to-r from-cyber-glow to-cyber-secondary"
   },
   {
-    category: "Soft Skills",
-    icon: Layers,
-    skills: ["Leadership", "Team Management", "Project Planning"],
-    color: "bg-gradient-to-r from-secondary to-accent"
-  },
-    {
-    category: "Cybersecurity",
-    icon: Layers,
-    skills: ["Networking", "Siem tools", "Penetration testing","Vulerability assesment"],
+    category: "Professional & Technical Skills",
+    icon: Brain,
+    skills: [
+      "Problem Solving",
+      "Risk Assessment",
+      "Collaboration & Leadership",
+      "Documentation & Reporting",
+      "Continuous Learning"
+    ],
     color: "bg-gradient-to-r from-secondary to-accent"
   }
 ];
@@ -59,15 +89,17 @@ const Skills = () => {
   return (
     <section className="py-20 px-6 bg-gradient-to-b from-background to-tech-elevated">
       <div className="max-w-6xl mx-auto">
+        {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-cyber bg-clip-text text-transparent">
-            My Skills
+            Technical Arsenal
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            A comprehensive toolkit for building modern web applications and solving complex problems
+            A blend of cybersecurity expertise and frontend engineering skills — built to protect, innovate, and elevate digital systems.
           </p>
         </div>
         
+        {/* Skills Grid */}
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skillCategories.map((category, index) => {
             const Icon = category.icon;
@@ -106,13 +138,18 @@ const Skills = () => {
           })}
         </div>
         
-        {/* Featured Skills */}
+        {/* Specialization Section */}
         <div className="mt-16 text-center">
           <h3 className="text-2xl font-bold mb-8 text-foreground">
-            Currently Expanding Into
+            Specializing In
           </h3>
           <div className="flex flex-wrap justify-center gap-4">
-            {[ "Advanced React", "Cloud Computing", "DevOps"].map((skill, index) => (
+            {[
+              "SOC Operations & Analysis",
+              "Threat Intelligence",
+              "Cloud Security (Azure & AWS)",
+              "Secure Web Application Development"
+            ].map((skill, index) => (
               <div 
                 key={index}
                 className="px-6 py-3 bg-gradient-cyber rounded-full text-primary-foreground font-medium hover:shadow-cyber transition-all duration-300 animate-slide-in"

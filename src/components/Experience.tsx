@@ -18,17 +18,10 @@ const experienceData = [
     type: "Development",
     current: false
   },
-  {
-    role: "UI/UX Designer",
-    company: "720 Degree Innovation Hub",
-    period: "Before University",
-    description: "Started my career in UI/UX design, building a strong foundation before pursuing higher education.",
-    type: "Design",
-    current: false
-  },
+
     {
-    role: "Cyersecurity analyst",
-    company: "TECH TALENT ACADEMY",
+    role: "Cybersecurity Analyst",
+    company: "Tech Talent Academy",
     period: "After University",
     description: "Started my career in cyber security, building a strong foundation before pursuing higher education.",
     type: "Security operation center",
